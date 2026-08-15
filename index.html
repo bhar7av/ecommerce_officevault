@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OfficeVault — Premium Office Apps. No Subscription.</title>
+  <meta name="description" content="Get Microsoft Word, Excel, PowerPoint and more — one-time payment, lifetime access. Book a free slot or get the full suite for just $10.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect rx='22' width='100' height='100' fill='%23fb6e90'/><text x='50' y='72' font-size='60' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>O</text></svg>">
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">OfficeVault</a>
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#activation">Activation</a></li>
+        <li><a href="#ticket">Book a Slot</a></li>
+      </ul>
+      <a href="#ticket" class="nav-cta">Raise a Ticket</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#products">Products</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#activation">Activation</a>
+      <a href="#ticket">Book a Slot</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero section">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="status-dot"></span>
+          Slots open · Accepting requests
+        </div>
+        <h1>Premium Office apps, no subscription</h1>
+        <p class="hero-sub">Word, Excel, PowerPoint &amp; more — one-time payment, lifetime access. No recurring fees, no hidden costs.</p>
+        <div class="hero-ctas">
+          <a href="#ticket" class="btn btn-primary magnetic">Get Full Suite →</a>
+          <a href="#ticket" class="btn btn-ghost magnetic">Book Free Slot</a>
+        </div>
+        <p class="hero-meta">One-time purchase · macOS &amp; Windows · 7 apps included</p>
+      </div>
+
+      <!-- Pulse Panel -->
+      <div class="pulse-panel">
+        <div class="pulse-graph">
+          <svg id="pulseGraph" viewBox="0 0 800 120" preserveAspectRatio="none">
+            <polyline id="ghostTrace" fill="none" stroke="#fb6e90" stroke-width="1.5" opacity="0.15" points=""/>
+            <polyline id="mainTrace" fill="none" stroke="#fb6e90" stroke-width="2" opacity="0.6" points=""/>
+          </svg>
+        </div>
+        <div class="pulse-readouts">
+          <div class="readout">
+            <span class="readout-label">Available Apps</span>
+            <span class="readout-value" id="readoutApps">7</span>
+          </div>
+          <div class="readout">
+            <span class="readout-label">Slots Remaining</span>
+            <span class="readout-value" id="readoutSlots">48</span>
+          </div>
+          <div class="readout">
+            <span class="readout-label">Suite Price</span>
+            <span class="readout-value" id="readoutPrice">$10</span>
+          </div>
+          <div class="readout">
+            <span class="readout-label">Status</span>
+            <span class="readout-value violet" id="readoutStatus">LIVE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stat Bar -->
+  <div class="stat-bar">
+    <div class="stat-item">
+      <div class="stat-number"><span class="spark mono">7</span></div>
+      <div class="stat-label">Apps Available</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number"><span class="spark mono">$10</span></div>
+      <div class="stat-label">One-Time Payment</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number"><span class="spark mono">500+</span></div>
+      <div class="stat-label">Happy Users</div>
+    </div>
+  </div>
+
+  <!-- Products -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="products-header">
+        <h2>What You Get</h2>
+        <p>Seven essential Office applications — each one licensed, fully functional, and yours to keep.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-icon word">W</div>
+          <h3>Word</h3>
+          <p>Write documents, essays, reports, and letters with full formatting power.</p>
+        </div>
+        <div class="product-card">
+          <div class="product-icon excel">X</div>
+          <h3>Excel</h3>
+          <p>Spreadsheets, formulas, pivot tables, and data visualization tools.</p>
+        </div>
+        <div class="product-card">
+          <div class="product-icon ppt">P</div>
+          <h3>PowerPoint</h3>
+          <p>Create presentations with animations, transitions, and designer templates.</p>
+        </div>
+        <div class="product-card">
+          <div class="product-icon outlook">O</div>
+          <h3>Outlook</h3>
+          <p>Professional email management with calendar and task integration.</p>
+        </div>
+        <div class="product-card">
+          <div class="product-icon onenote">N</div>
+          <h3>OneNote</h3>
+          <p>Digital notebook for organizing notes, clippings, and ideas across devices.</p>
+        </div>
+        <div class="product-card">
+          <div class="product-icon publisher">Pb</div>
+          <h3>Publisher</h3>
+          <p>Desktop publishing for flyers, brochures, newsletters, and marketing materials.</p>
+        </div>
+        <div class="product-card">
+          <div class="product-icon access">A</div>
+          <h3>Access</h3>
+          <p>Build and manage databases with tables, queries, forms, and reports.</p>
+        </div>
+        <div class="product-card" style="display:flex;align-items:center;justify-content:center;">
+          <p class="text-faint" style="font-size:14px;text-align:center;">More apps<br>coming soon</p>
+          <p class="text-faint" style="font-size:14px;text-align:center;">More apps<br>coming soon</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section section-alt" id="pricing">
+    <div class="container">
+      <div class="pricing-header">
+        <p class="eyebrow">Pricing</p>
+        <h2>Simple pricing</h2>
+        <p>No subscriptions, no surprises. Pick what works for you.</p>
+      </div>
+      <div class="pricing-grid">
+        <!-- Free Slot -->
+        <div class="pricing-card">
+          <span class="pricing-tier">Free Slot</span>
+          <div class="pricing-price"><span class="currency">$</span>0</div>
+          <p class="pricing-desc">Book a consultation slot — completely free, no obligations.</p>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Reserve your spot</li>
+            <li><span class="check">✓</span> We reach out to you</li>
+            <li><span class="check">✓</span> Ask any questions</li>
+            <li><span class="check">✓</span> No commitment required</li>
+          </ul>
+          <a href="#ticket" class="btn btn-ghost magnetic" style="width:100%;justify-content:center;">Book Free Slot</a>
+        </div>
+        <!-- Full Suite -->
+        <div class="pricing-card featured">
+          <span class="pricing-tier">Full Suite</span>
+          <div class="pricing-price"><span class="currency">$</span>10</div>
+          <p class="pricing-desc">All 7 Office applications — one-time payment, lifetime access.</p>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Word, Excel, PowerPoint</li>
+            <li><span class="check">✓</span> Outlook, OneNote</li>
+            <li><span class="check">✓</span> Publisher &amp; Access</li>
+            <li><span class="check">✓</span> Lifetime license</li>
+            <li><span class="check">✓</span> Setup assistance included</li>
+          </ul>
+          <a href="#ticket" class="btn btn-primary magnetic" style="width:100%;justify-content:center;">Get Started →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activation Guide -->
+  <section class="section" id="activation">
+    <div class="container">
+      <div class="activation-header">
+        <p class="eyebrow">Setup</p>
+        <h2>Office Activation</h2>
+        <p>Follow these steps to activate your Office apps on macOS. Simple, quick, and permanent.</p>
+      </div>
+
+      <!-- Steps -->
+      <div class="activation-steps">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Install Office</h3>
+            <p>Install Office for your macOS version from the table above. If you already have it installed, move to step 2.</p>
+          </div>
+        </div>
+
+        <div class="step-connector" aria-hidden="true">
+          <svg width="2" height="32" viewBox="0 0 2 32"><line x1="1" y1="0" x2="1" y2="32" stroke="#ffffff14" stroke-width="2" stroke-dasharray="4 4"/></svg>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Clean Existing Licenses</h3>
+            <p>If you have ever opened Office apps on your macOS, run the <strong>Office-Reset Tool 2.0 Beta 1</strong> to clean existing licenses. This ensures a fresh activation.</p>
+            <div class="step-note">
+              <span class="note-icon">⚡</span>
+              <span>A mirror download link will be provided after you raise a ticket.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-connector" aria-hidden="true">
+          <svg width="2" height="32" viewBox="0 0 2 32"><line x1="1" y1="0" x2="1" y2="32" stroke="#ffffff14" stroke-width="2" stroke-dasharray="4 4"/></svg>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Run the Activator</h3>
+            <p>Run the activator <code>.pkg</code> file and install it. <strong>Do not open any Office apps before installing the activator pkg file.</strong></p>
+            <div class="step-note warning">
+              <span class="note-icon">⚠</span>
+              <span>Important: Open Office apps only <em>after</em> the activator finishes installing.</span>
+            </div>
+          </div>
+        <div class="step-card success-step">
+          <div class="step-number">✓</div>
+          <div class="step-content">
+            <h3>Activated</h3>
+            <p>Your Office apps should now be fully activated. Open any app to verify.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Troubleshooting -->
+      <details class="troubleshoot-panel">
+        <summary class="troubleshoot-toggle">
+          <span>Activation Troubleshooting</span>
+          <span class="toggle-arrow">▾</span>
+        </summary>
+        <div class="troubleshoot-content">
+          <p class="troubleshoot-intro">If activation is not working, follow these steps in order:</p>
+          <ol class="troubleshoot-steps">
+            <li>
+              <strong>Uninstall all Office apps</strong>
+              <span class="text-dim">— Remove Word, Excel, PowerPoint, and all other Office apps from your Mac.</span>
+            </li>
+            <li>
+              <strong>Clean everything</strong>
+              <span class="text-dim">— Run the <strong>Office-Reset Tool 2.0 Beta 1</strong> to completely clean all leftover files, licenses, and preferences.</span>
+            </li>
+            <li>
+              <strong>Reinstall Office</strong>
+              <span class="text-dim">— Download and install Office fresh from the links provided.</span>
+            </li>
+            <li>
+              <strong>Follow the activation steps above</strong>
+              <span class="text-dim">— Run the activator pkg <em>before</em> opening any Office app.</span>
+            </li>
+          </ol>
+          <div class="troubleshoot-footer">
+            <p>Still having issues? <a href="#ticket">Raise a ticket</a> and we'll help you out.</p>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Ticket Booking Form -->
+  <section class="section" id="ticket">
+    <div class="container">
+      <div class="ticket-header">
+        <p class="eyebrow">Support</p>
+        <h2>Raise a ticket</h2>
+        <p>Fill out the form below and we'll get back to you. Your identity remains 100% anonymous.</p>
+      </div>
+      <div class="ticket-form-wrapper">
+        <!-- The actual form -->
+        <form id="ticketForm" action="https://api.web3forms.com/submit" method="POST">
+          <!-- Web3Forms access key -->
+          <input type="hidden" name="access_key" value="f4215615-a5bf-47f7-a8b4-cabe41f4582e" id="accessKey">
+          <input type="hidden" name="subject" value="New Ticket — OfficeVault">
+          <input type="hidden" name="from_name" value="OfficeVault Ticket System">
+          <!-- Honeypot spam trap -->
+          <input type="checkbox" name="botcheck" style="display:none !important;" tabindex="-1" autocomplete="off">
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 234 567 8900" required>
+            </div>
+            <div class="form-group">
+              <label for="social">WhatsApp / Instagram</label>
+              <input type="text" id="social" name="social_handle" placeholder="@handle or phone number" required>
+            </div>
+            <div class="form-group full">
+              <label for="plan">Select Plan</label>
+              <select id="plan" name="plan" required>
+                <option value="" disabled selected>Choose a plan</option>
+                <option value="Free Slot Booking">Free Slot — $0</option>
+                <option value="Full Office Suite — $10">Full Suite — $10</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="message">Message <span>(optional)</span></label>
+              <textarea id="message" name="message" placeholder="Any specific apps you need, questions, or notes..."></textarea>
+            </div>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary magnetic" id="submitBtn">
+              Submit Ticket →
+            </button>
+          </div>
+        </form>
+
+        <!-- Success State -->
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">✓</div>
+          <h3>Ticket Submitted</h3>
+          <div class="ticket-id" id="ticketId">OV-000000</div>
+          <p>We've received your request. You'll hear back within 24 hours.</p>
+          <br>
+          <a href="#" class="btn btn-ghost" onclick="resetForm(); return false;">Submit Another Ticket</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-logo">OfficeVault</p>
+      <nav class="footer-links">
+        <span><a href="#products">Products</a></span>
+        <span><a href="#pricing">Pricing</a></span>
+        <span><a href="#ticket">Raise a Ticket</a></span>
+      </nav>
+      <p class="footer-copy">&copy; 2026 OfficeVault. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

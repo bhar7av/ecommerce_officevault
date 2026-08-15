@@ -306,7 +306,7 @@
   }, observerOptions);
 
   // Add fade-in to sections
-  document.querySelectorAll('.product-card, .pricing-card, .stat-item, .ticket-form-wrapper, .step-card, .troubleshoot-panel').forEach((el) => {
+  document.querySelectorAll('.product-card, .pricing-card, .stat-item, .ticket-form-wrapper, .step-card, .troubleshoot-panel, .dashboard-preview').forEach((el) => {
     el.style.opacity = '0';
     el.style.transform = 'translateY(20px)';
     el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://officevault.xyz/sitemap.xml
+Sitemap: https://officevault.vercel.app/sitemap.xml
